@@ -55,22 +55,22 @@ page 50360 "Desk Dates Status Subpage AGB"
                 ApplicationArea = All;
                 Caption = 'Log';
                 Image = Administration;
-                Promoted = true;
-                PromotedCategory = Process;
+                // Promoted = true;
+                // PromotedCategory = Process;
                 RunObject = Page "Desk Dates St. Change LE AGB";
                 RunPageLink = "Desk Code" = field("Desk Code"), Date = field(Date);
                 ToolTip = 'Shows Log Entries';
-                PromotedOnly = true;
+                // PromotedOnly = true;
             }
             action(CancelRelease)
             {
                 ApplicationArea = All;
                 Caption = 'Cancel Release';
                 Image = Cancel;
-                Promoted = true;
-                PromotedCategory = Process;
+                // Promoted = true;
+                // PromotedCategory = Process;
                 ToolTip = 'Cancel selected Released Desk Dates';
-                PromotedOnly = true;
+                // PromotedOnly = true;
                 Visible = CancelReleaseVisible;
 
                 trigger OnAction()
@@ -86,10 +86,10 @@ page 50360 "Desk Dates Status Subpage AGB"
                 ApplicationArea = All;
                 Caption = 'Reserve';
                 Image = Reserve;
-                Promoted = true;
-                PromotedCategory = Process;
+                // Promoted = true;
+                // PromotedCategory = Process;
                 ToolTip = 'Reserve selected Desk Dates';
-                PromotedOnly = true;
+                // PromotedOnly = true;
                 Visible = ReserveVisible;
 
                 trigger OnAction()
@@ -105,10 +105,10 @@ page 50360 "Desk Dates Status Subpage AGB"
                 ApplicationArea = All;
                 Caption = 'Cancel Reservation';
                 Image = Cancel;
-                Promoted = true;
-                PromotedCategory = Process;
+                // Promoted = true;
+                // PromotedCategory = Process;
                 ToolTip = 'Cancel selected Reserved Desk Dates';
-                PromotedOnly = true;
+                // PromotedOnly = true;
                 Visible = CancelReservationVisible;
 
                 trigger OnAction()

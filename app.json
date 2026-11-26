@@ -1,28 +1,35 @@
 {
-  "id": "0878D471-0889-4041-814C-2B179B390147",
-  "name": "AL_Project",
+  "id": "fdc7cbd7-4d3c-46fe-8776-f73e87094205",
+  "name": "FlexDesk",
   "publisher": "Default publisher",
-  "version": "11.0.0.0",
+  "version": "1.0.0.1",
   "brief": "AL Project - Flex Desk",
   "description": "This is my Flex Desk Project.",
-  "privacyStatement": "https://agiles.com/en/dataprotection/",
-  "EULA": "http://info.agiles.com/en/agilesapps-eula/",
-  "help": "http://info.agiles.com/en/agilesapps-help/",
-  "url": "http://agiles.de",
-  "logo": "res/picture/logo/agiles.png",
-  "features": ["TranslationFile", "ExcludeGeneratedTranslations"],
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
   "target": "Cloud",
   "dependencies": [],
   "screenshots": [],
-  "platform": "17.0.0.0",
-  "application": "17.0.0.0",
+  "platform": "1.0.0.0",
+  "application": "25.0.0.0",
   "idRanges": [
     {
       "from": 50350,
       "to": 50400
     }
   ],
-  "contextSensitiveHelpUrl": "https://ALProject-FlexDesk.com/help/",
-  "showMyCode": true,
-  "runtime": "6.0"
+   "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "14.0",
+  "features": [
+    "NoImplicitWith",
+    "ExcludeGeneratedTranslations",
+    "TranslationFile"
+  ]
 }

@@ -2,20 +2,18 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Your own server",
+      "name": "Microsoft cloud sandbox",
+      "tenant": "46edc519-22aa-4684-8f4b-5cf7d1b00cd1",
       "request": "launch",
       "type": "al",
-      "environmentType": "OnPrem",
-      "server": "http://BC180DE",
-      "serverInstance": "BC",
-      "authentication": "UserPassword",
-      "startupObjectId": 22,
-      "startupObjectType": "Page",
-      "breakOnError": true,
+      "environmentType": "Sandbox",
+      "environmentName": "SandboxFlexDesk",
+      "breakOnError": "None",
       "launchBrowser": true,
+      "startupObjectId": 50363,
+      "startupObjectType": "Page",
       "enableLongRunningSqlStatements": true,
       "enableSqlInformationDebugger": true,
-      "tenant": "default",
       "schemaUpdateMode": "ForceSync"
     }
   ]
