@@ -873,6 +873,66 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Desks AGB - Action Release - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 1638351 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Role Center</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Flex Desk Role Center AGB - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1638351 - Action 960281562 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Flex Desk</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Flex Desk Role Center AGB - Action FlexDesk - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1638351 - Action 3238031860 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click to create Data</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Flex Desk Role Center AGB - Action Create Data AGB - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1638351 - Action 3238031860 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create Data</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Flex Desk Role Center AGB - Action Create Data AGB - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1638351 - Action 325246415 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Desks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Flex Desk Role Center AGB - Action Desk AGB - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1638351 - Action 325246415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Desks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Flex Desk Role Center AGB - Action Desk AGB - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1638351 - Action 576382792 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Desk Users</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Flex Desk Role Center AGB - Action Desk User AGB - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1638351 - Action 576382792 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Desk Users</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Flex Desk Role Center AGB - Action Desk User AGB - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1638351 - Action 3915710541 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click to find a free desk</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Flex Desk Role Center AGB - Action Find DesksAGB - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1638351 - Action 3915710541 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Find Desks</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Flex Desk Role Center AGB - Action Find DesksAGB - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1638351 - Action 4292927669 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Rooms</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Flex Desk Role Center AGB - Action Room AGB - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1638351 - Action 4292927669 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rooms</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Flex Desk Role Center AGB - Action Room AGB - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 2448157101 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Release Desk Dates</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -943,65 +1003,10 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Rooms AGB - Control Description - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 1582944983 - Action 3554510710 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>Flex Desk</source>
+        <trans-unit id="Profile 493377282 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Flex Desk Manager</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC AGB - Action Flex Desk AGB - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="PageExtension 1582944983 - Action 3915710541 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>Click to find a free desk</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC AGB - Action Find DesksAGB - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="PageExtension 1582944983 - Action 3915710541 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>Find Desks</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC AGB - Action Find DesksAGB - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="PageExtension 1582944983 - Action 2798968717 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>Setup</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC AGB - Action SetupAGB - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="PageExtension 1582944983 - Action 3238031860 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>Click to create Data</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC AGB - Action Create Data AGB - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="PageExtension 1582944983 - Action 3238031860 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>Create Data</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC AGB - Action Create Data AGB - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="PageExtension 1582944983 - Action 325246415 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>Show Desks</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC AGB - Action Desk AGB - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="PageExtension 1582944983 - Action 325246415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>Desks</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC AGB - Action Desk AGB - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="PageExtension 1582944983 - Action 576382792 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>Show Desk Users</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC AGB - Action Desk User AGB - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="PageExtension 1582944983 - Action 576382792 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>Desk Users</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC AGB - Action Desk User AGB - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="PageExtension 1582944983 - Action 4292927669 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>Show Rooms</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC AGB - Action Room AGB - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="PageExtension 1582944983 - Action 4292927669 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
-          <source>Rooms</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC AGB - Action Room AGB - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Profile FlexDeskManagerProfile - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3524543347 - EnumValue 4020758431 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Released</source>

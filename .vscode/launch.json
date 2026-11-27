@@ -10,7 +10,7 @@
       "environmentName": "SandboxFlexDesk",
       "breakOnError": "None",
       "launchBrowser": true,
-      "startupObjectId": 50363,
+      "startupObjectId": 50353,
       "startupObjectType": "Page",
       "enableLongRunningSqlStatements": true,
       "enableSqlInformationDebugger": true,
